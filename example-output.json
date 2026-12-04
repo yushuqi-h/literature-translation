@@ -1,0 +1,42 @@
+{
+  "case_id": "demo-case",
+  "status": "success",
+  "direction": "en2zh",
+  "scope": "指定段落",
+  "translation": "我们发现该方法可能将准确率提高 12.5%。",
+  "glossary": [
+    {"source_term": "density functional theory", "target_term": "密度泛函理论", "first_occurrence": "S2", "note": "缩写 DFT 保留"},
+    {"source_term": "DFT", "target_term": "DFT", "first_occurrence": "S2", "note": "首次出现处为「密度泛函理论（DFT）」"}
+  ],
+  "segments": [
+    {
+      "id": "S1",
+      "section": "Abstract",
+      "source_page": 1,
+      "source_para": 1,
+      "source_text": "We found that the method may improve accuracy by 12.5%.",
+      "translation": "我们发现该方法可能将准确率提高 12.5%。",
+      "notes": "found→发现；may→可能（保留限定强度）；12.5% 保留",
+      "seg_status": "ok"
+    },
+    {
+      "id": "S2",
+      "section": "Methods",
+      "source_page": 1,
+      "source_para": 2,
+      "source_text": "Density functional theory (DFT) was applied to the system [12].",
+      "translation": "密度泛函理论（DFT）被应用于该系统 [12]。",
+      "notes": "术语锁定：density functional theory→密度泛函理论；[12] 保留",
+      "seg_status": "ok"
+    }
+  ],
+  "verification": {
+    "completeness": {"source_count": 2, "translated_count": 2, "missing_ids": []},
+    "numbers_units": {"checked": true, "mismatches": []},
+    "citations": {"checked": true, "mismatches": []},
+    "terms": {"checked": true, "inconsistencies": []},
+    "negation_hedges": {"checked": true, "issues": []}
+  },
+  "uncertainty": [],
+  "change_records": []
+}

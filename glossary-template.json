@@ -1,0 +1,20 @@
+[
+  {
+    "source_term": "density functional theory",
+    "target_term": "密度泛函理论",
+    "first_occurrence": "S2",
+    "note": "缩写 DFT 保留"
+  },
+  {
+    "source_term": "DFT",
+    "target_term": "DFT",
+    "first_occurrence": "S2",
+    "note": "首次出现处为「密度泛函理论（DFT）」"
+  },
+  {
+    "source_term": "machine learning",
+    "target_term": "机器学习",
+    "first_occurrence": "S1",
+    "note": "领域通用译名"
+  }
+]
